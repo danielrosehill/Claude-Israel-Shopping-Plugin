@@ -14,6 +14,7 @@ The `find-product` skill is the default entry point for "find me X" / "where can
 - **Trusted vendors per category** — [`data/trusted-vendors.json`](data/trusted-vendors.json), searched in waves. Defaults: computer parts → KSP, Ivory, TMS, then Plonter, Bug; microphones and audio → KZPro, Speed of Sound, Halilit, Kley Zemer, then Sound Check, HeadSound, La-Bama, KSP, Ivory; microphones and recording headsets → Speed of Sound, Sound Check, HeadSound, KZPro, then Halilit, Kley Zemer, La-Bama, Shalmon, Kol HaMusica, Next Pro, Diaz (via Zap), Bug, KSP. Each vendor carries its verified search URL and route. Add your own in `<plugin-data-dir>/trusted-vendors.json`.
 - **.co.il web search** for retailers neither Zap nor the trusted list covers.
 - **Import options** — Amazon delivered to Israel and AliExpress, with landed cost against the local best price.
+- **Ask stores** — skill `ask-store`: short Hebrew WhatsApp messages asking stores for their recommendation, sent after approval, with replies logged and graded as a customer-service screen.
 - **Store reputation** — skill `store-reputation`: Zap store-card counts (`skills/store-reputation/scripts/zap_reputation.py <siteid>`) plus the Google Maps rating, combined into one verdict.
 - **Branch stock** at KSP and Ivory when you want to pick it up.
 
