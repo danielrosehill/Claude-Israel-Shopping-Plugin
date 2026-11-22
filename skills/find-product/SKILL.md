@@ -42,7 +42,9 @@ Report vendors the user trusts even when Zap already lists them: their own site 
 
 ### C. Wider Israeli web (.co.il)
 
-- Web search `"<brand> <model>" site:co.il` and `"<brand> <model>" מחיר`; drop news, blogs and review sites.
+- **First query, always: `<brand> <model> site:il מחיר`.** The `site:il` restriction plus one Hebrew commercial word is the simplest reliable way to surface local suppliers. Example: `Audio Technica M50X-STS site:il מחיר`. Swap the Hebrew word if results are thin: `מחיר` (price) → `במלאי` (in stock) → `קנייה` (buy) → `יבואן` (importer).
+- Then `"<brand> <model>" site:co.il` and `"<brand> <model>" מחיר`; drop news, blogs and review sites.
+- Run it in Google in a real browser when the built-in web search is US-only or ignores `site:`; the built-in search often misses Israeli shops.
 - When web search is thin or blocked, escalate to Exa (`exa__web_search_exa`, describe the page: "Israeli online store product page selling <model>").
 - For specialists, `python3 scripts/stores.py --category <tag>` (5,590-store roster from Zap, specialists ranked first; see strategies doc § Store roster) and search the top matches.
 - Any retailer found here that is not in the roster or the trusted list: mention it as a candidate for `/add-store`.

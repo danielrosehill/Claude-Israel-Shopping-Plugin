@@ -8,7 +8,7 @@ description: Ask Israeli stores for their recommendation on a purchase with a sh
 Israeli retail returns are hard and delivery can be unreliable (`docs/israeli-retail-culture.md`), so how a store answers a pre-sale question is a cheap preview of how it treats you after the sale. This skill asks for a recommendation and records how the store responds.
 
 ## 1. Pick stores and find the channel
-- Use the stores already found (e.g. from `find-product`) or the ones the user names.
+- Use the stores already found (e.g. from `find-product`) or the ones the user names. To find more local suppliers fast, Google `<brand model> site:il מחיר`.
 - Find the store's WhatsApp, in this order:
   1. a `wa.me/<number>` or `api.whatsapp.com/send?phone=<number>` link on the product or contact page (extract only the digits, not the prefilled text);
   2. a mobile number (05x) on the contact page, which is usually WhatsApp;

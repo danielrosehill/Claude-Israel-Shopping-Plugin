@@ -208,6 +208,7 @@ Locale params:
 
 Try in this order; don't run more than 3–4 per session (Google rate-limits).
 
+0. **`<brand model> site:il מחיר`** — the default first query for local suppliers: `site:il` plus one Hebrew commercial word. Example: `Audio Technica M50X-STS site:il מחיר`. Alternates for the Hebrew word: `במלאי`, `קנייה`, `יבואן`.
 1. **`"<brand model>" site:.il`** — best for known-SKU lookups, Hebrew-term reverse-lookup, finding any IL retailer carrying the product. Quote the model number to stop Google relaxing it.
 2. **`"<brand model>" site:co.il`** — narrower, commercial-only (skips `.org.il`, `.ac.il`, `gov.il`). Use when (1) is too noisy.
 3. **`מחיר <hebrew term> <brand>`** — the word `מחיר` ("price") is a strong commercial-intent signal. Good when you have a category but not a specific model.
