@@ -95,6 +95,8 @@ Channels run: Zap ✓ (N vendors) · Trusted: KSP ✓, Ivory ✓, TMS ✗ (no hi
 
 Then a short verdict: best local price, best trusted-vendor price, best import option and whether it beats local after VAT, and any warranty difference (official importer vs parallel import matters for electronics).
 
+Frame the verdict for Israeli retail, not US retail: returns are often difficult and domestic delivery can be unreliable (see `docs/israeli-retail-culture.md`). Never recommend a local "try it and return it" gamble; favour the option that is right first time, and phone to confirm stock.
+
 ## Rules
 
 - Never invent a price or stock state. A channel with no extractable price says so.
