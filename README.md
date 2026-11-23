@@ -16,7 +16,7 @@ The `find-product` skill is the default entry point for "find me X" / "where can
 - **Import options** — Amazon delivered to Israel and AliExpress, with landed cost against the local best price.
 - **Ask stores** — skill `ask-store`: short Hebrew WhatsApp messages asking stores for their recommendation, sent after approval, with replies logged and graded as a customer-service screen.
 - **Store reputation** — skill `store-reputation`: Zap store-card counts (`skills/store-reputation/scripts/zap_reputation.py <siteid>`) plus the Google Maps rating, combined into one verdict.
-- **Branch stock** at KSP and Ivory when you want to pick it up.
+- **Branch stock at KSP and Ivory: required** whenever the shortlist includes their items and you may pick up. Availability of the same model differs by branch, and a chain-level "in stock" is not branch-level. Check by item id, for a branch or a whole city (`--branch ירושלים`); see § Skills: branch stock.
 
 Every result row shows **where it ships from, how long delivery takes, the delivery options** (courier, pickup point, store pickup, Israel Post) and their cost. Prices default to **₪ including VAT**; ask for **dollars** and/or **excluding VAT** (business buyers who reclaim VAT) and the whole table switches basis, with the exchange rate and date stated. A standing default can go in `<plugin-data-dir>/preferences.json`, e.g. `{"currency": "USD", "vat": "ex", "buyer": "business"}`.
 
@@ -42,12 +42,15 @@ Every result row shows **where it ships from, how long delivery takes, the deliv
 - `ksp-branch-stock` — is it in stock at a given KSP branch? Search, URL, item id or מק"ט in; price, in-stock and last-unit flags per branch out. Stdlib Python, with a browser fallback for when KSP's bot filter kicks in.
 - `ivory-branch-stock` — the same for Ivory, from the data behind its "הצג זמינות מלאי בסניפים" popup.
 
-Both default to your home branches from `<plugin-data-dir>/home-branches.json`, e.g. `{"ksp": ["57"], "ivory": ["24"]}`. Endpoint notes and traps: [`docs/search-strategies.md`](docs/search-strategies.md) § Per-branch stock.
+Both default to your home branches from `<plugin-data-dir>/home-branches.json`, e.g. `{"ksp": ["57"], "ivory": ["24"]}`. A city name checks every branch in it (`--branch ירושלים`).
+
+Field notes (2026-11-23): search on both sites is weak on model codes, so resolve the item id first and run by id; 0 branches in stock does not mean unavailable online; KSP's `last_unit` flag looks unreliable. Agents using the plugin through a catalogue rather than an install can `catalogue__read` the script and run it with `python3 -I` (stdlib only). Endpoint notes and traps: [`docs/search-strategies.md`](docs/search-strategies.md) § Per-branch stock.
 
 AliExpress lives in the companion plugin [`aliexpress-israel-skills`](https://github.com/danielrosehill/Aliexpress-Israel-Skills) (search, true prices, landed cost, $75 de-minimis, Israeli reviews, cart). This plugin keeps `compare-to-local` (is an AliExpress item sold in Israel, and for how much) and calls the companion from `find-product`.
 
 ## History
 
+- 2026-11-23 (v1.14.1): KSP/Ivory branch-stock docs: resolve the id before checking, city-wide `--branch`, 0 branches ≠ unavailable, `last_unit` flagged unreliable, how to run the scripts from the catalogue; branch stock made a required `find-product` step.
 - 2026-11-20: `find-product`, trusted vendors and `scripts/zap.py` added. The AliExpress skills (`search-aliexpress`, `fetch-listing`, `fetch-listing-api`, `free-shipping-only`, `il-reviews-show`, `exclude-combo-deals`) and the `research/` notes moved to `aliexpress-israel-skills`.
 
 Strategy and know-how (Hebrew terms, verified URL patterns and routes per retailer, trusted vendors, Amazon-to-Israel, sourcing waterfall, store roster) live in [`docs/search-strategies.md`](docs/search-strategies.md). The commands reference it rather than restating.

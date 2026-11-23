@@ -110,8 +110,12 @@ Used by the `ksp-branch-stock` and `ivory-branch-stock` skills. Reverse-engineer
 Traps:
 
 - **KSP `mlay` takes `uinsql`, not the URL id.** Passing the URL id (e.g. 410052 instead of 372624) returns a well-formed response with every branch at `qnt: 0`. That looks like "sold out everywhere" and is wrong. `/m_action/api/item/<uin>` gives the `uinsql`.
-- **KSP `qnt` is a 0/1 flag, not a unit count.** `isLastItem: true` marks the last unit. `pickupDeliveryBranches` in search results lists exactly the branches with `qnt > 0` (checked on 10 items), so search alone answers in/out-of-stock.
+- **KSP `qnt` is a 0/1 flag, not a unit count.** `isLastItem` was read as "last unit" on 2026-10-26, but on 2026-11-23 it came back true for almost every in-stock branch across unrelated items (monitor arm, phone, laundry shelf): observed, unverified; don't tell the user "last unit" without a second signal. `pickupDeliveryBranches` in search results lists exactly the branches with `qnt > 0` (checked on 10 items), so search alone answers in/out-of-stock.
 - **Ivory `notAvailable: 1`** renders as the orange "i" (orderable to the branch) or grey cross; only `isAvailable: 1` (green tick) means on the shelf. Checked against the popup for product 160813.
+- **0 branches is not "unavailable".** Branch stock excludes the warehouse and online home delivery. On 2026-11-23 KSP items 272655, 342225 and 387754 (Brateck desk frames) showed 0 branches nationally while the site still sold them, with correct `uinsql` (observed). Say "not in any branch; online availability unknown".
+- **Search is weak on model codes; check by id.** On 2026-11-23 KSP search for `M07-23`, `Brateck M07` and `רגליים חשמליות` returned baby bottles, mice and foot massagers; Ivory search for `Lumi` returned laptops and watches. Resolve the item id (product URL, Zap vendor row, or `"<brand> <model>" site:ksp.co.il` / `site:ivory.co.il` via Exa) and run the checker by id. If searching, use the category noun from the retailer's own product titles (`שלדת שולחן` for a desk frame).
+- **City filter:** branch names start with or contain the city, so `--branch ירושלים` matches every Jerusalem branch (KSP 27/57/68; Ivory King George, Givat Shaul, Talpiot), confirmed 2026-11-23.
+- **Without a local install:** `catalogue__read` the script id (`skill:israel-shopping/ksp-branch-stock/scripts/ksp_stock.py`, `.../ivory-branch-stock/scripts/ivory_stock.py`), write it to an empty scratch dir, run with `python3 -I`. Both are stdlib-only.
 - Branch tables: `skills/ksp-branch-stock/references/ksp-branches.md`, `skills/ivory-branch-stock/references/ivory-branches.md`.
 
 ### Fallback when a retailer returns nothing

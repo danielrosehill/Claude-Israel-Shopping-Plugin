@@ -7,6 +7,8 @@ description: Find where to buy a product in Israel, and at what price, by runnin
 
 The default entry point for an Israeli shopping question. Do not stop at the first source that answers: the point is to run every relevant channel, proactively, and report them side by side. The individual commands and skills (`/search-zap`, `/tech-product-search`, `ksp-branch-stock`, …) are the building blocks; this skill decides which to run and merges their results.
 
+> **Branch stock is a required step, not an extra.** Whenever the shortlist includes a KSP or Ivory item and the user may pick up, run `ksp-branch-stock` / `ivory-branch-stock` (step 1E) for their branches or city. The same model is in stock at some branches and not others, and a chain-level "in stock" (website, Zap) is not branch-level.
+
 Paths below are relative to the plugin root. Strategy detail (Hebrew terms, URL patterns, VAT rules) is in `docs/search-strategies.md`.
 
 ## 0. Pin down the product (always)
@@ -55,9 +57,18 @@ Report vendors the user trusts even when Zap already lists them: their own site 
 - **AliExpress:** prefer the `aliexpress-israel-skills` plugin (deep search with true SKU prices, landed cost, the $75 de-minimis). If it is not installed, search `he.aliexpress.com` in a real browser and compute landed cost by hand (item + shipping to IL; 18% VAT above $75). Only for unbranded items or when the user accepts AliExpress.
 - Landed cost for either: run the `israel-import-tax` skill (USD 75 exemption, VAT, duty and purchase tax by HS code) rather than a rule of thumb, and compare against the Israeli best price with `/rrp-check` logic.
 
-### E. Stock and pickup (when the user wants it today or names a place)
+### E. Branch stock (required for KSP/Ivory items unless the user wants delivery only)
 
-`ksp-branch-stock` and `ivory-branch-stock` on the shortlisted items, for the user's home branches.
+Run `ksp-branch-stock` and `ivory-branch-stock` on every shortlisted KSP or Ivory item, for the user's home branches or city:
+
+```
+python3 skills/ksp-branch-stock/scripts/ksp_stock.py <ksp item id> --branch ירושלים
+python3 skills/ivory-branch-stock/scripts/ivory_stock.py <ivory product id> --branch ירושלים
+```
+
+- Pass the **item id** (from the vendor URL or Zap row), not a model-code search: both retailers' search is weak on model codes (2026-11-23).
+- A city name matches all its branches. No local install: see each skill's "Running it without a local install".
+- 0 branches in stock means "not in any branch; online availability unknown", not "unavailable". Don't report "last unit" from KSP's flag alone.
 
 ## 2. Price basis: currency and VAT
 
@@ -108,3 +119,4 @@ Frame the verdict for Israeli retail, not US retail: returns are often difficult
 - Prefer the official-importer offer when prices are within ~5% and the user has not said otherwise.
 - The user's trusted vendors are always searched for their categories, whether or not Zap lists them.
 - Record the date: Israeli prices move weekly.
+- Never write "in stock" for a KSP or Ivory row from the chain-level site or Zap; give the branch-level result or say it wasn't checked.
