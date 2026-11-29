@@ -46,12 +46,12 @@ Both default to your home branches from `<plugin-data-dir>/home-branches.json`, 
 
 Field notes (2026-11-23): search on both sites is weak on model codes, so resolve the item id first and run by id; 0 branches in stock does not mean unavailable online; KSP's `last_unit` flag looks unreliable. Agents using the plugin through a catalogue rather than an install can `catalogue__read` the script and run it with `python3 -I` (stdlib only). Endpoint notes and traps: [`docs/search-strategies.md`](docs/search-strategies.md) § Per-branch stock.
 
-AliExpress lives in the companion plugin [`aliexpress-israel-skills`](https://github.com/danielrosehill/Aliexpress-Israel-Skills) (search, true prices, landed cost, $75 de-minimis, Israeli reviews, cart). This plugin keeps `compare-to-local` (is an AliExpress item sold in Israel, and for how much) and calls the companion from `find-product`.
+AliExpress lives in the companion plugin [`aliexpress-shopper`](https://github.com/danielrosehill/Aliexpress-Shopper) (search, true prices, landed cost, $75 de-minimis, Israeli reviews, cart). This plugin keeps `compare-to-local` (is an AliExpress item sold in Israel, and for how much) and calls the companion from `find-product`.
 
 ## History
 
 - 2026-11-23 (v1.14.1): KSP/Ivory branch-stock docs: resolve the id before checking, city-wide `--branch`, 0 branches ≠ unavailable, `last_unit` flagged unreliable, how to run the scripts from the catalogue; branch stock made a required `find-product` step.
-- 2026-11-20: `find-product`, trusted vendors and `scripts/zap.py` added. The AliExpress skills (`search-aliexpress`, `fetch-listing`, `fetch-listing-api`, `free-shipping-only`, `il-reviews-show`, `exclude-combo-deals`) and the `research/` notes moved to `aliexpress-israel-skills`.
+- 2026-11-20: `find-product`, trusted vendors and `scripts/zap.py` added. The AliExpress skills (`search-aliexpress`, `fetch-listing`, `fetch-listing-api`, `free-shipping-only`, `il-reviews-show`, `exclude-combo-deals`) and the `research/` notes moved to `aliexpress-shopper`.
 
 Strategy and know-how (Hebrew terms, verified URL patterns and routes per retailer, trusted vendors, Amazon-to-Israel, sourcing waterfall, store roster) live in [`docs/search-strategies.md`](docs/search-strategies.md). The commands reference it rather than restating.
 
