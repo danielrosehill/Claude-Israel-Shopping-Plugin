@@ -22,6 +22,7 @@ Every result row shows **where it ships from, how long delivery takes, the deliv
 
 ## Skill: import tax
 
+- `small-order-delivery` — lowest delivered total for a small basket (signs, stickers, small hardware) when 35-50 NIS delivery fees dwarf the goods: Hebrew vendor sweep, size-grid unit prices, free pickup in your city, break-even fee for shops with no published fee, AliExpress Choice comparison. Home city and vendor-notes file from `<plugin-data-dir>/preferences.json`.
 - `israel-import-tax` — landed cost of a personal import: USD 75 exemption, VAT, duty and purchase tax by HS code, FTA origin proof, approvals, refunds, plus a stdlib `landed_cost.py`. Called from `find-product`, `compare-to-local` and `/rrp-check`; rules dated and pointed at the live Tax Authority calculator.
 
 ## Commands (slash)
@@ -50,6 +51,7 @@ AliExpress lives in the companion plugin [`aliexpress-shopper`](https://github.c
 
 ## History
 
+- 2026-12-14 (v1.15.0): new skill `small-order-delivery`.
 - 2026-11-23 (v1.14.1): KSP/Ivory branch-stock docs: resolve the id before checking, city-wide `--branch`, 0 branches ≠ unavailable, `last_unit` flagged unreliable, how to run the scripts from the catalogue; branch stock made a required `find-product` step.
 - 2026-11-20: `find-product`, trusted vendors and `scripts/zap.py` added. The AliExpress skills (`search-aliexpress`, `fetch-listing`, `fetch-listing-api`, `free-shipping-only`, `il-reviews-show`, `exclude-combo-deals`) and the `research/` notes moved to `aliexpress-shopper`.
 
