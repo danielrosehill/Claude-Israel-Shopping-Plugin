@@ -51,6 +51,7 @@ AliExpress lives in the companion plugin [`aliexpress-shopper`](https://github.c
 
 ## History
 
+- 2026-12-18 (v1.16.0): `ksp-branch-stock` browses KSP categories with filter tags (`--cat`, `--tag`, `--facets`), sort (`--sort price|price-desc|newest|oldest|top`), paging and `--no-stock`.
 - 2026-12-14 (v1.15.0): new skill `small-order-delivery`.
 - 2026-11-23 (v1.14.1): KSP/Ivory branch-stock docs: resolve the id before checking, city-wide `--branch`, 0 branches ≠ unavailable, `last_unit` flagged unreliable, how to run the scripts from the catalogue; branch stock made a required `find-product` step.
 - 2026-11-20: `find-product`, trusted vendors and `scripts/zap.py` added. The AliExpress skills (`search-aliexpress`, `fetch-listing`, `fetch-listing-api`, `free-shipping-only`, `il-reviews-show`, `exclude-combo-deals`) and the `research/` notes moved to `aliexpress-shopper`.

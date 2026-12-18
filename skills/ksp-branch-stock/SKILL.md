@@ -22,6 +22,25 @@ KSP search is title-based. On 2026-11-23 (observed) it did badly on model codes:
 2. Run the checker by id: `python3 scripts/ksp_stock.py <id> --branch <city>`.
 3. Only if no id turns up, search with the category noun as it appears in KSP product titles (`שלדת שולחן`, not a generic `רגליים`), plus the Latin brand.
 
+## Browse a category with filters and sort (better than search for generic products)
+
+KSP's category pages have filter groups (סוג, יצרן, ואט, גוון אור, IP, אחריות...) and a sort menu (מיון לפי). The JSON API takes both, so use them instead of a title search whenever the product is a category rather than a model code. Mapped on 2026-12-18 from `ksp.co.il/web/cat/7420` (floodlights).
+
+- **Filters are tag ids joined with `..` in the path:** `/web/cat/7420..6854` is floodlights (7420) filtered to "plugs into a socket" (6854). Tags AND together: `7420..6854..13419` adds brand NISKO and returned 2 items. The API path is the same: `/m_action/api/category/7420..6854`.
+- **Sort is `?sort=N`:** 1 price low→high, 2 price high→low, 3 newest, 4 oldest, 5 top results (default). Confirmed from the web UI's URL (`?sort=4` after picking "מהישנים לחדשים"). Works with `?search=` too.
+- **Paging:** 12 items a page, `?page=N`. `result.next` gives the next page number. The script follows it up to `--limit`.
+- **Facets:** `result.filter` lists every group with each tag's `action` (the path to filter by it) and `products_count`. Search results carry the same facets, so a search can find the category id and tag ids.
+- **Price caveat:** `sort=1` orders by the price *after* automatic coupons, which the API's `price` / `min_price` don't carry. On 2026-12-18 the NISKO WORKER FIT 50W showed `price: 129` in the API, but ₪69 on the page (NISKO 50% offer), and sorted between ₪55 and ₪95. Read the item page for the price you'll pay.
+
+```bash
+python3 scripts/ksp_stock.py https://ksp.co.il/mob/cat/7420 --facets              # groups + tag ids, no stock calls
+python3 scripts/ksp_stock.py --cat 7420 --tag 6854 --sort price --limit 20 --no-stock
+python3 scripts/ksp_stock.py "פנס הצפה" --facets                                   # find the category and tags from a search
+python3 scripts/ksp_stock.py --cat 7420..6854 --sort price --branch ירושלים         # with branch stock
+```
+
+A `/web/cat/` or `/mob/cat/` URL works as the target. `--no-stock` skips the per-item `mlay` calls, so use it to survey a category, then check stock on the shortlist.
+
 ## Home branches
 
 Branch filter order: `--branch` flags, then `<plugin-data-dir>/home-branches.json`, then every branch. The plugin data dir is `$CLAUDE_USER_DATA/israel-shopping/`, else `$XDG_DATA_HOME/claude-plugins/israel-shopping/`, else `~/.local/share/claude-plugins/israel-shopping/`.
@@ -88,4 +107,5 @@ List items not at the home branch but in stock nearby (same `region`) in a short
 - Never report stock you didn't fetch. If a call failed, say which.
 - An item whose every branch is `in_stock: false` while the website shows "add to cart" has two causes. (1) The wrong id reached the stock endpoint (the `sku` trap in `docs/search-strategies.md`): the script avoids it, but check the `sku` field differs from `id`. (2) The ids are right and the item is sold online or from a warehouse only (see "Reading the data"). Never report "out of stock everywhere" or "unavailable"; say "not in any branch".
 - An irrelevant search result (baby bottles for a desk frame) means the search missed, not that KSP lacks the item. Resolve the id and retry by id.
-- Keep searches to what's needed (`--limit`): every result costs one stock call.
+- Keep searches to what's needed (`--limit`): every result costs one stock call. Survey with `--no-stock` first.
+- For a generic product (a floodlight, a shelf), browse the category with a filter instead of searching. Title search mixed hardwired and plug-in floodlights, while the `חיבור לשקע` tag split them cleanly.
