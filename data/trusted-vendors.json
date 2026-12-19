@@ -1,6 +1,6 @@
 {
   "_about": "Trusted Israeli vendors to search directly, per product category, in waves. Wave 1 is always searched for the category; wave 2 when wave 1 misses, is thin, or the user wants breadth. Search URL patterns use {q} for the URL-encoded query (Hebrew category noun + Latin brand/model). 'route' is the backend that was verified to work: curl = plain GET with a desktop Chrome UA from an Israeli IP; script = a bundled script; browser = real browser only (bot wall). Users add or override vendors in <plugin-data-dir>/trusted-vendors.json (same shape; entries with the same 'id' replace these). The full roster of ~800+ Israeli stores with Zap categories is the Israel-Online-Stores dataset (see docs/search-strategies.md). 'delivery' holds free_over_ils (0 = always free), fee_ils, lead_time and a note, read from the shop's site or an anonymous cart on 'checked'; fees can vary by region and item size, so confirm at checkout.",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "vendors": {
     "ksp": {
       "name": "KSP",
@@ -311,9 +311,11 @@
         "checked": "2026-12-19"
       },
       "delivery": {
+        "free_over_ils": 390.0,
         "fee_ils": 55.0,
+        "lead_time": "1-7 business days",
         "confidence": "confirmed",
-        "checked": "2026-12-19"
+        "checked": "2026-12-20"
       }
     },
     "wholesaletrading": {
@@ -3477,7 +3479,7 @@
       "delivery": {
         "free_over_ils": 300.0,
         "confidence": "confirmed",
-        "checked": "2026-12-19"
+        "checked": "2026-12-20"
       }
     },
     "carmiwoods": {
