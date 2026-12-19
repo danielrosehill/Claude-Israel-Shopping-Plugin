@@ -371,6 +371,20 @@
         "שילוט",
         "שלט PVC"
       ]
+    },
+    "electronic_components": {
+      "en_aliases": [
+        "electronic components",
+        "maker boards",
+        "arduino",
+        "raspberry pi",
+        "sensors"
+      ],
+      "he_terms": [
+        "רכיבים אלקטרוניים",
+        "רכיבי אלקטרוניקה",
+        "חיישנים"
+      ]
     }
   }
 }

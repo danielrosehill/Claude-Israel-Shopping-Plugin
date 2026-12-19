@@ -868,6 +868,94 @@
         "confidence": "confirmed",
         "checked": "2026-12-14"
       }
+    },
+    "4project": {
+      "name": "4Project",
+      "domain": "4project.co.il",
+      "search_url": "https://www.4project.co.il/search?keywords={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "note": "Fee shown at checkout",
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "hackstore": {
+      "name": "Hackstore (אלקטרוניכאן)",
+      "domain": "hackstore.co.il",
+      "search_url": "https://hackstore.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 60.0,
+        "lead_time": "up to 5 business days",
+        "note": "Pickup point 35",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "piitel": {
+      "name": "Piitel (פייטל)",
+      "domain": "piitel.co.il",
+      "search_url": "https://piitel.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 37.0,
+        "lead_time": "up to 5 business days",
+        "note": "UPS locker or pickup point 21",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "microbit": {
+      "name": "LightHouse micro:bit Israel (מיקרוביט ישראל)",
+      "domain": "microbit.co.il",
+      "search_url": "https://www.microbit.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 58.0,
+        "note": "Pickup point 10",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "robokit": {
+      "name": "Robokit",
+      "domain": "robokit.co.il",
+      "search_url": "https://robokit.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 350.0,
+        "fee_ils": 59.0,
+        "lead_time": "3 business days by courier",
+        "note": "Registered mail 25 (about 14 business days)",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
     }
   },
   "categories": {
@@ -1065,6 +1153,18 @@
         "shinua",
         "medway",
         "tools4u"
+      ]
+    },
+    "electronics_components": {
+      "label": "Electronic components, maker boards, soldering, test gear, cables",
+      "wave1": [
+        "4project",
+        "piitel"
+      ],
+      "wave2": [
+        "hackstore",
+        "microbit",
+        "robokit"
       ]
     }
   }
