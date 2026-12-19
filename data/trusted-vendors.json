@@ -956,6 +956,515 @@
         "confidence": "confirmed",
         "checked": "2026-12-19"
       }
+    },
+    "kolbobarilan": {
+      "name": "Kolbo Bar-Ilan (כלבו בר אילן)",
+      "domain": "kolbobarilan.co.il",
+      "search_url": "https://kolbobarilan.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 10873,
+        "reviews": 2,
+        "reviews_last_year": 0,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 49.0,
+        "note": "Delivers within Jerusalem only",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "tsc": {
+      "name": "TSC (המרכז לאספקה טכנית)",
+      "domain": "tsc.co.il",
+      "search_url": "https://www.tsc.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 65.0,
+        "lead_time": "3-10 business days",
+        "note": "By weight: up to 25 kg 65, up to 70 kg 185",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "madafimonline": {
+      "name": "Madafim Online (מדפים אונליין)",
+      "domain": "madafimonline.co.il",
+      "search_url": "https://www.madafimonline.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 200.0,
+        "lead_time": "1-14 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "madafal": {
+      "name": "Madaf-Al (מדף-על)",
+      "domain": "madaf-al.co.il",
+      "search_url": "https://www.madaf-al.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "note": "Centre 99, remote areas 199",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "yosibox": {
+      "name": "Yosibox (יוסיבוקס)",
+      "domain": "yosibox.com",
+      "search_url": "https://www.yosibox.com/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "btechtools": {
+      "name": "B-Tech Tools (ביטק טולס)",
+      "domain": "b-techtools.co.il",
+      "search_url": "https://b-techtools.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 11440,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 399.0,
+        "fee_ils": 52.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "ginges": {
+      "name": "Ginges (ג'ינג'ס הגברה ותאורה)",
+      "domain": "ginges.co.il",
+      "search_url": "https://www.ginges.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 349.0,
+        "fee_ils": 40.0,
+        "lead_time": "2-6 business days",
+        "note": "Minimum order 50",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "polypack": {
+      "name": "Poly Pack (פולי אריזות)",
+      "domain": "poly-pack.co",
+      "search_url": "https://www.poly-pack.co/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "easypacking": {
+      "name": "Easy Packing (איזי פאקינג)",
+      "domain": "easypacking.co.il",
+      "search_url": "https://easypacking.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "lead_time": "within 24 hours if ordered by 14:00, not Fri-Sat",
+        "note": "Jerusalem area, within 24 hours; fee not stated online",
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "vla": {
+      "name": "VLA Packaging (פלא אריזות)",
+      "domain": "vla.co.il",
+      "search_url": "https://www.vla.co.il/?s={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "note": "Prices exclude VAT",
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "hakollamovil": {
+      "name": "Hakol LaMovil (הכל למוביל)",
+      "domain": "hakol-lamovil.co.il",
+      "search_url": "https://www.hakol-lamovil.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 88.0,
+        "lead_time": "up to 4 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "bestbox": {
+      "name": "Best Box (בסט בוקס)",
+      "domain": "bestbox.co.il",
+      "search_url": "https://bestbox.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "materials": {
+      "name": "Materials (מטיריאלס)",
+      "domain": "materials.co.il",
+      "search_url": "https://materials.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 1200.0,
+        "lead_time": "up to 5 business days",
+        "note": "From 29",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "kartonhadarom": {
+      "name": "Karton HaDarom (נייר וקרטון הדרום)",
+      "domain": "kartonhadarom.com",
+      "search_url": "https://www.kartonhadarom.com/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 2500.0,
+        "fee_ils": 38.0,
+        "lead_time": "1-9 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "packagingproducts": {
+      "name": "Packaging Products (מוצרי אריזה)",
+      "domain": "packaging-products.co.il",
+      "search_url": "https://packaging-products.co.il/?s={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 1500.0,
+        "note": "35-60 below the threshold; free over 600 in the centre, 1500 countrywide",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "kartonmalgezon": {
+      "name": "Karton & Malgezon (הקרטון והמלגזון)",
+      "domain": "kartonmalgezon.co.il",
+      "search_url": "https://kartonmalgezon.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "note": "From 30 in selected areas",
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "arizote": {
+      "name": "Arizot Eichut (אריזות איכות)",
+      "domain": "arizot-e.com",
+      "search_url": "https://www.arizot-e.com/?s={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 1000.0,
+        "fee_ils": 50.0,
+        "lead_time": "up to 5 business days",
+        "note": "Minimum order 300",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "zipbag": {
+      "name": "ClipBag (קליפבג)",
+      "domain": "zipbag.co.il",
+      "search_url": "https://zipbag.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 49.9,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "pcdepot": {
+      "name": "PC Depot",
+      "domain": "pcdepot.co.il",
+      "search_url": "https://pcdepot.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 1152,
+        "reviews": 3,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "piloshlatim": {
+      "name": "Pilo Signs (פילו שלטים)",
+      "domain": "pilo-shlatim.co.il",
+      "search_url": "https://pilo-shlatim.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "grafomania": {
+      "name": "Grafomania (גרפומניה)",
+      "domain": "grafomania.co.il",
+      "search_url": "https://grafomania.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 35.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "stickdecor": {
+      "name": "StickDecor (סטיק דקור)",
+      "domain": "stickdecor.co.il",
+      "search_url": "https://www.stickdecor.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 4769,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 300.0,
+        "fee_ils": 30.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "firecenter": {
+      "name": "Fire Center (פאייר סנטר)",
+      "domain": "firecenter.co.il",
+      "search_url": "https://www.firecenter.co.il/%D7%AA%D7%95%D7%A6%D7%90%D7%95%D7%AA-%D7%97%D7%99%D7%A4%D7%95%D7%A9/?search={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "esh": {
+      "name": "Esh Safety (אש)",
+      "domain": "esh.org.il",
+      "search_url": "https://esh.org.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 60.0,
+        "note": "Registered mail 25",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "glilon": {
+      "name": "Glilon (גלילון)",
+      "domain": "glilon.com",
+      "search_url": "https://www.glilon.com/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 5239,
+        "reviews": 34,
+        "reviews_last_year": 0,
+        "positive_share": 0.94,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "osh": {
+      "name": "OSH Institute shop (המוסד לבטיחות ולגהות)",
+      "domain": "shop.osh.org.il",
+      "search_url": "https://shop.osh.org.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "mydoordesigns": {
+      "name": "My Door",
+      "domain": "mydoordesigns.com",
+      "search_url": "https://mydoordesigns.com/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 499.0,
+        "fee_ils": 40.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "dcpack": {
+      "name": "DC Pack",
+      "domain": "dcpack.co.il",
+      "search_url": "https://www.dcpack.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 1000.0,
+        "lead_time": "up to 7 business days",
+        "note": "Free over 1000 before VAT; delivery capped at 150. Many items sold in bulk multiples",
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "100dek": {
+      "name": "100dek",
+      "domain": "100dek.co.il",
+      "search_url": "https://www.100dek.co.il/search?keywords={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "packingstation": {
+      "name": "Packing Station (פקינג סטיישן)",
+      "domain": "packing-station.co.il",
+      "search_url": "https://packing-station.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "note": "Centre from 49, next day 85; elsewhere see checkout",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
     }
   },
   "categories": {
@@ -997,7 +1506,8 @@
         "labama",
         "ksp",
         "ivory",
-        "audioline"
+        "audioline",
+        "ginges"
       ]
     },
     "musical_instruments": {
@@ -1052,7 +1562,8 @@
         "whitehouseltd",
         "atlasts",
         "owlmarket",
-        "agrooz"
+        "agrooz",
+        "btechtools"
       ]
     },
     "office": {
@@ -1137,9 +1648,18 @@
       "wave1": [
         "itzuvim",
         "mcarmel",
-        "stamped"
+        "stamped",
+        "grafomania",
+        "glilon"
       ],
-      "wave2": []
+      "wave2": [
+        "piloshlatim",
+        "stickdecor",
+        "firecenter",
+        "esh",
+        "osh",
+        "mydoordesigns"
+      ]
     },
     "trolleys_handling": {
       "label": "Trolleys, hand trucks, janitor and medical carts, material handling",
@@ -1165,6 +1685,49 @@
         "hackstore",
         "microbit",
         "robokit"
+      ]
+    },
+    "storage_shelving": {
+      "label": "Storage crates, parts bins, shelving and racking",
+      "wave1": [
+        "shazartech",
+        "owlmarket",
+        "tsc",
+        "madafimonline",
+        "yosibox"
+      ],
+      "wave2": [
+        "mashiachtechbuild",
+        "akolbopro",
+        "polack",
+        "atlasts",
+        "kolbobarilan",
+        "madafal",
+        "btechtools"
+      ]
+    },
+    "packaging": {
+      "label": "Packaging, zip bags, cartons, moving supplies",
+      "wave1": [
+        "easypacking",
+        "hakollamovil",
+        "arizote",
+        "zipbag",
+        "dcpack"
+      ],
+      "wave2": [
+        "misradia",
+        "guyoffice",
+        "polypack",
+        "vla",
+        "bestbox",
+        "materials",
+        "kartonhadarom",
+        "packagingproducts",
+        "kartonmalgezon",
+        "pcdepot",
+        "100dek",
+        "packingstation"
       ]
     }
   }

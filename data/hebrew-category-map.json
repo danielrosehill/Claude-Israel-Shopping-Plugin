@@ -385,6 +385,38 @@
         "רכיבי אלקטרוניקה",
         "חיישנים"
       ]
+    },
+    "storage_crates_shelving": {
+      "en_aliases": [
+        "parts bins",
+        "storage crates",
+        "euro box",
+        "metal shelving",
+        "parts drawers"
+      ],
+      "he_terms": [
+        "ארקליות",
+        "ארגזי פלסטיק",
+        "מדפים",
+        "מידוף מתכת",
+        "ארונית מגירות"
+      ]
+    },
+    "packaging_supplies": {
+      "en_aliases": [
+        "zip bags",
+        "cartons",
+        "bubble wrap",
+        "packing tape",
+        "moving boxes"
+      ],
+      "he_terms": [
+        "שקיות זיפר",
+        "קרטונים",
+        "ניילון פצפצים",
+        "סרט אריזה",
+        "חומרי אריזה"
+      ]
     }
   }
 }
