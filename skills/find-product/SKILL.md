@@ -35,6 +35,8 @@ Plain HTTP from an Israeli residential IP; Zap rejects headless browsers. Pick t
 
 Load `data/trusted-vendors.json`, merged with the user's `<plugin-data-dir>/trusted-vendors.json` if present (same `id` replaces). Search every **wave 1** vendor for the category. Search **wave 2** too when wave 1 has fewer than two hits, the item is niche, or the user asked for breadth.
 
+Where a vendor has a `delivery` object, use it to estimate delivered totals early (free threshold, fee, lead time) and to see when a basket nearly earns free delivery. It is dated (`checked`): confirm the fee at checkout for the shortlist.
+
 Per vendor, use its `route`:
 - `script` → the command in `how` (KSP, Ivory: also returns branch stock).
 - `curl` → GET `search_url` with `{q}` URL-encoded and a desktop Chrome User-Agent; grep the model string and price near it.

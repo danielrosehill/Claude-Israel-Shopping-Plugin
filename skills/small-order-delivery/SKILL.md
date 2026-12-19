@@ -20,6 +20,8 @@ Read `<plugin-data-dir>/preferences.json` if present (`<plugin-data-dir>` is def
 - `vendor_notes`: path or repo URL of the user's vendor delivery-terms file (free threshold, fee, pickup per domain).
   Read it before searching and add every fee or threshold you read to it afterwards, if the user keeps one.
 
+Also read the `delivery` objects in `data/trusted-vendors.json` (free threshold, fee, lead time, date checked).
+
 ## 1. Fix the basket
 
 List every line with quantity, size and material, and whether the text is stock or custom. The whole basket goes to
