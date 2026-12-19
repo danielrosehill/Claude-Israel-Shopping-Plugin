@@ -2423,6 +2423,1291 @@
         "confidence": "confirmed",
         "checked": "2026-12-19"
       }
+    },
+    "adeltools": {
+      "name": "Adel Tools (עאדל חיר אספקה טכנית)",
+      "domain": "adeltools.co.il",
+      "search_url": "https://adeltools.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6516,
+        "reviews": 1,
+        "reviews_last_year": 0,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 89.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "allpr": {
+      "name": "All Product (אול פרודוקט)",
+      "domain": "all-pr.co.il",
+      "search_url": "https://www.all-pr.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 5690,
+        "reviews": 26,
+        "reviews_last_year": 0,
+        "positive_share": 0.88,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 45.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "alltoolsdepot": {
+      "name": "All Tools Depot (מחסני כלי עבודה)",
+      "domain": "alltoolsdepot.com",
+      "search_url": "https://www.alltoolsdepot.com/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6078,
+        "reviews": 14,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "note": "Pickup point free",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "almogtech": {
+      "name": "Almog Tech (אלמוג ציוד טכני)",
+      "domain": "almog-tech.com",
+      "search_url": "https://www.almog-tech.com/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 8053,
+        "reviews": 60,
+        "reviews_last_year": 0,
+        "positive_share": 0.73,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 800.0,
+        "fee_ils": 35.0,
+        "note": "Up to 16 kg",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "amirtools": {
+      "name": "Amir Tools (אמיר כלי עבודה)",
+      "domain": "amirtools.co.il",
+      "search_url": "https://www.amirtools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6427,
+        "reviews": 36,
+        "reviews_last_year": 0,
+        "positive_share": 0.83,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 50.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "amosbld": {
+      "name": "AmosBld",
+      "domain": "amosbld.co.il",
+      "search_url": "https://www.amosbld.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 12054,
+        "reviews": 1,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "amsalemtools": {
+      "name": "Amsalem-Tools",
+      "domain": "amsalem-tools.co.il",
+      "search_url": "https://www.amsalem-tools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 8919,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "amtools": {
+      "name": "AMTools",
+      "domain": "amtools.co.il",
+      "search_url": "https://www.amtools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6592,
+        "reviews": 46,
+        "reviews_last_year": 0,
+        "positive_share": 0.98,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "atlastools": {
+      "name": "AtlasTools",
+      "domain": "atlastools.co.il",
+      "search_url": "https://www.atlastools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 3249,
+        "reviews": 221,
+        "reviews_last_year": 2,
+        "positive_share": 0.96,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "birgeyhaemek": {
+      "name": "Birgei HaEmek (ברגי העמק)",
+      "domain": "birgeyhaemek.co.il",
+      "search_url": "https://www.birgeyhaemek.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13323,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 45.0,
+        "note": "Up to 20 kg",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "davidmalka": {
+      "name": "David Malka (דוד מלכה ובניו)",
+      "domain": "davidmalka.konimbo.co.il",
+      "search_url": "https://davidmalka.konimbo.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 10957,
+        "reviews": 1,
+        "reviews_last_year": 1,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 40.0,
+        "lead_time": "up to 7 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "elitaieb": {
+      "name": "Eli Taieb (אלי טייב)",
+      "domain": "elitaieb.co.il",
+      "search_url": "https://www.elitaieb.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 7946,
+        "reviews": 1,
+        "reviews_last_year": 0,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 600.0,
+        "fee_ils": 39.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "etzhaoren": {
+      "name": "EtzHaoren",
+      "domain": "etzhaoren.co.il",
+      "search_url": "https://www.etzhaoren.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 10217,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "gaia": {
+      "name": "Gaia (גאיה)",
+      "domain": "gaia.co.il",
+      "search_url": "https://www.gaia.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13352,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 500.0,
+        "lead_time": "14 days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "habob": {
+      "name": "Habob Yitzhak (חבוב יצחק)",
+      "domain": "habob.co.il",
+      "search_url": "https://habob.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 8860,
+        "reviews": 5,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 999.0,
+        "fee_ils": 39.0,
+        "lead_time": "up to 7 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "haboosh": {
+      "name": "HaBoosh",
+      "domain": "haboosh.com",
+      "search_url": "https://www.haboosh.com/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 5885,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "hassonshop": {
+      "name": "Hasson",
+      "domain": "hasson-shop.co.il",
+      "search_url": "https://www.hasson-shop.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6213,
+        "reviews": 98,
+        "reviews_last_year": 0,
+        "positive_share": 0.86,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "hml": {
+      "name": "HML",
+      "domain": "hml.co.il",
+      "search_url": "https://hml.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 3278,
+        "reviews": 163,
+        "reviews_last_year": 0,
+        "positive_share": 0.98,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "hydrosystems": {
+      "name": "Hydro Systems (הידרו סיסטמס)",
+      "domain": "hydrosystems.co.il",
+      "search_url": "https://www.hydrosystems.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 4144,
+        "reviews": 31,
+        "reviews_last_year": 0,
+        "positive_share": 0.9,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 1000.0,
+        "fee_ils": 39.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "idan88": {
+      "name": "Idan 88 (עידן 88)",
+      "domain": "idan88.co.il",
+      "search_url": "https://www.idan88.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13123,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 500.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "iwtools": {
+      "name": "iwtools",
+      "domain": "iwtools.co.il",
+      "search_url": "https://www.iwtools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 9887,
+        "reviews": 8,
+        "reviews_last_year": 0,
+        "positive_share": 0.5,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "kolbohaggai": {
+      "name": "Kolbo Haggai (כלבו חגי)",
+      "domain": "kolbohaggai.co.il",
+      "search_url": "https://www.kolbohaggai.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13306,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 40.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "ledicostore": {
+      "name": "Ledico",
+      "domain": "ledico-store.com",
+      "search_url": "https://www.ledico-store.com/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 8983,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "mastertools": {
+      "name": "Master Tools (מאסטר טולס)",
+      "domain": "master-tools.co.il",
+      "search_url": "https://www.master-tools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13186,
+        "reviews": 1,
+        "reviews_last_year": 0,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 299.0,
+        "fee_ils": 50.0,
+        "lead_time": "1-10 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "meirhamair": {
+      "name": "Meir-Hamair",
+      "domain": "meirhamair.co.il",
+      "search_url": "https://www.meirhamair.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 1761,
+        "reviews": 1,
+        "reviews_last_year": 0,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "merkazhasharon": {
+      "name": "Merkaz-Hasharon",
+      "domain": "merkaz-hasharon.co.il",
+      "search_url": "https://www.merkaz-hasharon.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 5829,
+        "reviews": 2,
+        "reviews_last_year": 2,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "methamcelim": {
+      "name": "Metham HaCelim (מתחם הכלים)",
+      "domain": "methamcelim.co.il",
+      "search_url": "https://www.methamcelim.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13265,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 400.0,
+        "fee_ils": 39.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "momotools": {
+      "name": "Momo Tools (מומו טולס)",
+      "domain": "momotools.co.il",
+      "search_url": "https://www.momotools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13351,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 20.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "moseri": {
+      "name": "Moseri (מוסרי)",
+      "domain": "moseri.co.il",
+      "search_url": "https://www.moseri.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 4603,
+        "reviews": 335,
+        "reviews_last_year": 0,
+        "positive_share": 0.9,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 999.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "mtrltd": {
+      "name": "MTR-LTD",
+      "domain": "mtr-ltd.co.il",
+      "search_url": "https://www.mtr-ltd.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 2473,
+        "reviews": 7,
+        "reviews_last_year": 0,
+        "positive_share": 0.29,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "ohanacenter": {
+      "name": "Ohana Center (אוחנה סנטר)",
+      "domain": "ohanacenter.co.il",
+      "search_url": "https://www.ohanacenter.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 8041,
+        "reviews": 1,
+        "reviews_last_year": 0,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 40.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "olamhaasiya": {
+      "name": "Olam HaAsiya (עולם העשיה)",
+      "domain": "olamhaasiya.konimbo.co.il",
+      "search_url": "https://olamhaasiya.konimbo.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 8882,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "peryltd": {
+      "name": "PeryLtd",
+      "domain": "peryltd.co.il",
+      "search_url": "https://www.peryltd.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13364,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "pivinshop": {
+      "name": "Pivin Shop",
+      "domain": "pivinshop.co.il",
+      "search_url": "https://pivinshop.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 11963,
+        "reviews": 3,
+        "reviews_last_year": 0,
+        "positive_share": 0.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 39.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "sbardugo": {
+      "name": "SBardugo",
+      "domain": "sbardugo.co.il",
+      "search_url": "https://www.sbardugo.co.il/catalogsearch/result/?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6395,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "shivukshalev": {
+      "name": "Shivuk Shalev (שיווק שלו)",
+      "domain": "shivukshalev.co.il",
+      "search_url": "https://www.shivukshalev.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13049,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 38.0,
+        "lead_time": "2-7 business days",
+        "note": "Pickup point 20; heavy items 50",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "shopkli": {
+      "name": "Shopkli (שופ כלי)",
+      "domain": "shopkli.co.il",
+      "search_url": "https://www.shopkli.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 5642,
+        "reviews": 7,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 40.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "sinaistore": {
+      "name": "Sinai Store (סיני סטור)",
+      "domain": "sinaistore.com",
+      "search_url": "https://www.sinaistore.com/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 11920,
+        "reviews": 37,
+        "reviews_last_year": 0,
+        "positive_share": 0.95,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 329.0,
+        "fee_ils": 35.0,
+        "note": "Heavy items about 200 extra",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "skylinetrade": {
+      "name": "Skyline (סקייליין אספקה טכנית)",
+      "domain": "skyline-trade.co.il",
+      "search_url": "https://www.skyline-trade.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 10966,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 34.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "superlang": {
+      "name": "Superlang (סופר לנג)",
+      "domain": "superlang.co.il",
+      "search_url": "https://superlang.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 4690,
+        "reviews": 100,
+        "reviews_last_year": 0,
+        "positive_share": 0.93,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 280.0,
+        "fee_ils": 25.0,
+        "note": "Near Jerusalem",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "tagorc": {
+      "name": "Tagor Center (טאגור סנטר)",
+      "domain": "tagorc.co.il",
+      "search_url": "https://www.tagorc.co.il/?s={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 5819,
+        "reviews": 2,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 299.0,
+        "fee_ils": 39.0,
+        "lead_time": "3-5 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "tapro": {
+      "name": "Tapro",
+      "domain": "tapro.co.il",
+      "search_url": "https://www.tapro.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 12821,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 495.0,
+        "fee_ils": 39.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "technoavi": {
+      "name": "Techno Avi (טכנו אבי)",
+      "domain": "technoavi.co.il",
+      "search_url": "https://www.technoavi.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 4964,
+        "reviews": 25,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "technoshlomo": {
+      "name": "TechnoShlomo",
+      "domain": "technoshlomo.co.il",
+      "search_url": "https://www.technoshlomo.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 9641,
+        "reviews": 287,
+        "reviews_last_year": 13,
+        "positive_share": 0.94,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "tigertools": {
+      "name": "Tiger Tools (טייגר כלי עבודה)",
+      "domain": "tigertools.co.il",
+      "search_url": "https://www.tigertools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 13209,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 38.0,
+        "lead_time": "up to 12 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "toolsonline": {
+      "name": "ToolsOnline",
+      "domain": "toolsonline.co.il",
+      "search_url": "https://www.toolsonline.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 9042,
+        "reviews": 16,
+        "reviews_last_year": 5,
+        "positive_share": 0.69,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "toolsworld": {
+      "name": "Tools World (עולם הכלים)",
+      "domain": "toolsworld.co.il",
+      "search_url": "http://www.toolsworld.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6561,
+        "reviews": 97,
+        "reviews_last_year": 0,
+        "positive_share": 0.89,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 300.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "yolatools": {
+      "name": "Yola Tools",
+      "domain": "yolatools.co.il",
+      "search_url": "https://www.yolatools.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 11937,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 850.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "chch": {
+      "name": "Hashmal Haham (חשמל חכם)",
+      "domain": "ch-ch.co.il",
+      "search_url": "https://www.ch-ch.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 10230,
+        "reviews": 440,
+        "reviews_last_year": 40,
+        "positive_share": 0.96,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "lead_time": "up to 7 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "sbrs": {
+      "name": "SBRS",
+      "domain": "sbrs.co.il",
+      "search_url": "https://www.sbrs.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 6225,
+        "reviews": 307,
+        "reviews_last_year": 0,
+        "positive_share": 0.96,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 27.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "simaneidereh": {
+      "name": "Simanei Derech (סימני דרך)",
+      "domain": "simaneidereh.co.il",
+      "search_url": "https://www.simaneidereh.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": 5664,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 299.0,
+        "note": "To a Cheetah pickup point",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "semicom": {
+      "name": "Semicom (סמיקום)",
+      "domain": "semicom.co.il",
+      "search_url": "https://www.semicom.co.il/catalogsearch/result/?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 35.0,
+        "note": "Pickup point 20",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "michloltools": {
+      "name": "Michlol (מכלול)",
+      "domain": "michlol-tools.com",
+      "search_url": "https://www.michlol-tools.com/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "vazanab": {
+      "name": "Vazana Brothers (האחים וזאנה)",
+      "domain": "vazanab.co.il",
+      "search_url": "https://vazanab.co.il/?s={q}&post_type=product",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "hblonline": {
+      "name": "Hakol B LaBayit (הכל B לבית)",
+      "domain": "hblonline.co.il",
+      "search_url": "https://www.hblonline.co.il/search?q={q}",
+      "route": "curl",
+      "notes": "Search results with prices in the HTML (2026-12-19).",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 35.0,
+        "note": "Beit Shemesh area",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "tiradorhd": {
+      "name": "Tirador (טיראדור)",
+      "domain": "tiradorhd.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": 9143,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 300.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "carmiwoods": {
+      "name": "Stein Carmi Woods (שטיין כרמי עצים)",
+      "domain": "carmi-woods.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 250.0,
+        "lead_time": "see shop",
+        "note": "Board haulage within Jerusalem",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "pirzulgerassi": {
+      "name": "Pirzul Gerassi (פרזול ג'רסי)",
+      "domain": "pirzul-gerassi.com",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "hayadit": {
+      "name": "Mekor HaYadit VeHaBoreg (מקור הידית והבורג)",
+      "domain": "hayadit.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "tsidky": {
+      "name": "Ask Tsidky (תשאלו את צדקי)",
+      "domain": "tsidky.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 39.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "depocenter": {
+      "name": "Depo Center (דיפו סנטר)",
+      "domain": "depocenter.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "aspaka": {
+      "name": "A.A.M Technical Supply (א.ע.מ הספקה טכנית)",
+      "domain": "aspaka.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": 10232,
+        "reviews": 7,
+        "reviews_last_year": 0,
+        "positive_share": 1.0,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 850.0,
+        "note": "Up to 20 kg",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "topsafe": {
+      "name": "Emunut U-Bitachon (אמינות ובטחון)",
+      "domain": "top-safe.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 49.0,
+        "lead_time": "up to 48 hours",
+        "note": "Safes cost more",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "magenpirzul": {
+      "name": "Magen Pirzul (מגן פרזול)",
+      "domain": "magenpirzul.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
+    },
+    "multitool": {
+      "name": "MultiTool (מולטיטול)",
+      "domain": "multitool.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": 7937,
+        "reviews": 3,
+        "reviews_last_year": 0,
+        "positive_share": 0.67,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 349.0,
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "kolziud": {
+      "name": "Kol Ziud (כל ציוד)",
+      "domain": "kol-ziud.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": 13375,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 500.0,
+        "fee_ils": 50.0,
+        "lead_time": "8 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "alonchen": {
+      "name": "Alon Chen (אלון חן)",
+      "domain": "alonchen.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": 9797,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "fee_ils": 90.0,
+        "lead_time": "10 business days",
+        "note": "Courier orders need a 400 minimum",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "klock": {
+      "name": "KLOCK",
+      "domain": "klock.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": 13537,
+        "reviews": 0,
+        "reviews_last_year": 0,
+        "positive_share": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "free_over_ils": 0,
+        "fee_ils": 0.0,
+        "lead_time": "3-5 business days",
+        "confidence": "confirmed",
+        "checked": "2026-12-19"
+      }
+    },
+    "otomat": {
+      "name": "Automat (אוטומט)",
+      "domain": "otomat.co.il",
+      "search_url": null,
+      "route": "browser",
+      "notes": "No curl search route found on 2026-12-19.",
+      "zap": {
+        "siteid": null,
+        "checked": "2026-12-19"
+      },
+      "delivery": {
+        "confidence": "inferred",
+        "checked": "2026-12-19"
+      }
     }
   },
   "categories": {
@@ -2452,11 +3737,11 @@
       "wave2": [
         "tms",
         "plonter",
-        "allmobile",
-        "netcom",
-        "benkeepcs",
         "audioline",
-        "cplace"
+        "benkeepcs",
+        "cplace",
+        "allmobile",
+        "netcom"
       ]
     },
     "microphones_audio": {
@@ -2473,15 +3758,15 @@
         "labama",
         "ksp",
         "ivory",
-        "audioline",
-        "ginges",
-        "sharonr",
-        "headphones",
         "aviyaffe",
+        "audioline",
+        "soundworld",
+        "ginges",
+        "headphones",
         "tzlilmeitar",
         "drumbite",
-        "harmoniamusic",
-        "soundworld"
+        "sharonr",
+        "harmoniamusic"
       ]
     },
     "musical_instruments": {
@@ -2515,7 +3800,8 @@
       "wave2": [
         "ace",
         "ivory",
-        "electrica"
+        "electrica",
+        "chch"
       ]
     },
     "tools_home": {
@@ -2530,24 +3816,89 @@
       ],
       "wave2": [
         "ksp",
-        "bniyah",
-        "mashiachtechbuild",
-        "birgeihadarom",
-        "igil",
-        "shazartech",
-        "polack",
-        "whitehouseltd",
-        "atlasts",
+        "klock",
         "owlmarket",
+        "mashiachtechbuild",
+        "superlang",
+        "tagorc",
+        "mastertools",
+        "birgeihadarom",
+        "alltools",
         "agrooz",
+        "toolsworld",
+        "tiradorhd",
+        "sinaistore",
+        "multitool",
         "btechtools",
+        "toolsmaster",
+        "methamcelim",
+        "tapro",
+        "kolziud",
+        "beithimum",
+        "gaia",
+        "idan88",
+        "elitaieb",
+        "shivukhagay",
+        "razmanulim",
+        "almogtech",
+        "yolatools",
+        "aspaka",
+        "habob",
+        "moseri",
+        "hydrosystems",
+        "igil",
+        "momotools",
+        "skylinetrade",
+        "semicom",
+        "hblonline",
+        "bniyah",
+        "shivukshalev",
+        "tigertools",
+        "atlasts",
+        "pivinshop",
+        "tsidky",
+        "whitehouseltd",
+        "davidmalka",
+        "kolbohaggai",
+        "ohanacenter",
+        "shopkli",
+        "polack",
+        "allpr",
+        "birgeyhaemek",
+        "shazartech",
+        "topsafe",
+        "amirtools",
+        "adeltools",
+        "alonchen",
+        "carmiwoods",
         "besttools",
         "asatools",
-        "alltools",
-        "toolsmaster",
-        "beithimum",
-        "shivukhagay",
-        "razmanulim"
+        "alltoolsdepot",
+        "amosbld",
+        "amsalemtools",
+        "amtools",
+        "atlastools",
+        "etzhaoren",
+        "haboosh",
+        "hassonshop",
+        "hml",
+        "iwtools",
+        "ledicostore",
+        "meirhamair",
+        "merkazhasharon",
+        "mtrltd",
+        "olamhaasiya",
+        "peryltd",
+        "sbardugo",
+        "technoavi",
+        "technoshlomo",
+        "toolsonline",
+        "michloltools",
+        "vazanab",
+        "pirzulgerassi",
+        "hayadit",
+        "depocenter",
+        "magenpirzul"
       ]
     },
     "office": {
@@ -2560,15 +3911,15 @@
       "wave2": [
         "ksp",
         "ivory",
-        "twiner",
-        "pythagoras",
         "misradia",
-        "guyoffice",
+        "twiner",
+        "dyoink",
+        "pythagoras",
         "einsteinonline",
+        "guyoffice",
         "graphos",
         "tablecenter",
-        "officestyle",
-        "dyoink"
+        "officestyle"
       ]
     },
     "power_battery": {
@@ -2582,9 +3933,9 @@
       "wave2": [
         "nitecore",
         "ivory",
+        "ynot",
         "hocoisrael",
-        "dealbuy",
-        "ynot"
+        "dealbuy"
       ]
     },
     "lighting_flashlights": {
@@ -2628,15 +3979,15 @@
         "wholesaletrading"
       ],
       "wave2": [
-        "ymor",
-        "prokitchen",
-        "mall4all",
-        "4545",
-        "bniyah",
-        "snonitshop",
         "bagi",
         "johnsonclean",
-        "olamhanikayon"
+        "snonitshop",
+        "olamhanikayon",
+        "ymor",
+        "bniyah",
+        "prokitchen",
+        "mall4all",
+        "4545"
       ]
     },
     "signs_labels": {
@@ -2649,12 +4000,12 @@
         "glilon"
       ],
       "wave2": [
-        "piloshlatim",
         "stickdecor",
-        "firecenter",
+        "mydoordesigns",
         "esh",
-        "osh",
-        "mydoordesigns"
+        "piloshlatim",
+        "firecenter",
+        "osh"
       ]
     },
     "trolleys_handling": {
@@ -2664,8 +4015,8 @@
         "medikal"
       ],
       "wave2": [
-        "brandtools",
         "drortools",
+        "brandtools",
         "shinua",
         "medway",
         "tools4u"
@@ -2678,9 +4029,9 @@
         "piitel"
       ],
       "wave2": [
-        "hackstore",
+        "robokit",
         "microbit",
-        "robokit"
+        "hackstore"
       ]
     },
     "storage_shelving": {
@@ -2694,12 +4045,12 @@
       ],
       "wave2": [
         "mashiachtechbuild",
+        "btechtools",
         "akolbopro",
-        "polack",
         "atlasts",
+        "polack",
         "kolbobarilan",
-        "madafal",
-        "btechtools"
+        "madafal"
       ]
     },
     "packaging": {
@@ -2714,12 +4065,12 @@
       "wave2": [
         "misradia",
         "guyoffice",
+        "materials",
+        "packagingproducts",
+        "kartonhadarom",
         "polypack",
         "vla",
         "bestbox",
-        "materials",
-        "kartonhadarom",
-        "packagingproducts",
         "kartonmalgezon",
         "pcdepot",
         "100dek",
@@ -2740,8 +4091,8 @@
         "littlepenguin"
       ],
       "wave2": [
-        "knulitoy",
-        "nanobebe"
+        "nanobebe",
+        "knulitoy"
       ]
     },
     "lighting_electrical": {
@@ -2752,8 +4103,9 @@
       ],
       "wave2": [
         "dealteora",
+        "stavled",
         "morningstarlights",
-        "stavled"
+        "otomat"
       ]
     },
     "housewares": {
@@ -2766,6 +4118,14 @@
       "wave2": [
         "clickshop"
       ]
+    },
+    "camping_outdoor": {
+      "label": "Camping and outdoor gear",
+      "wave1": [
+        "sbrs",
+        "simaneidereh"
+      ],
+      "wave2": []
     }
   }
 }

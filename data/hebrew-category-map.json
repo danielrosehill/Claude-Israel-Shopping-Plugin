@@ -417,6 +417,18 @@
         "סרט אריזה",
         "חומרי אריזה"
       ]
+    },
+    "camping_outdoor": {
+      "en_aliases": [
+        "camping gear",
+        "outdoor gear",
+        "hiking equipment"
+      ],
+      "he_terms": [
+        "ציוד קמפינג",
+        "ציוד מחנאות",
+        "ציוד טיולים"
+      ]
     }
   }
 }
